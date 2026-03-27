@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>个人主页</title>
+<style>
+body{font-family:Arial;max-width:800px;margin:40px auto;padding:0 20px;}
+button{margin:0 5px;padding:6px 12px;}
+.zh,.en{display:none;}
+.show{display:block;}
+</style>
+</head>
+<body>
+<button onclick="show('zh')">中文</button>
+<button onclick="show('en')">English</button>
+
+<div class="zh show">
+<h1>林忠亮</h1>
+<p>学校/专业：华东政法大学 | 法学/会计学</p >
+<p>研究/职业方向：数据分析、金融、法律合规</p >
+<p>邮箱：3053767814@qq.com</p >
+<h2>个人简介</h2>
+<p>具备扎实的专业基础，擅长数据分析、统计建模与学术写作，注重逻辑与实践结合。</p >
+<h2>技能</h2>
+<ul>
+<li>Python、数据分析、数据可视化</li>
+<li>计量经济学、统计学、会计核算</li>
+<li>学术写作、文档整理、逻辑分析</li>
+</ul>
+<h2>教育经历</h2>
+<p>华东政法大学 本科</p >
+<p>最后更新：2026-03-27</p >
+</div>
+
+<div class="en">
+<h1>Zhongliang Lin</h1>
+<p>University: East China University of Political Science and Law | Law/Accounting</p >
+<p>Research: Data Analysis, Finance, Legal Compliance</p >
+<p>Email: 3053767814@qq.com</p >
+<h2>About Me</h2>
+<p>With solid professional foundation, proficient in data analysis, statistical modeling and academic writing.</p >
+<h2>Skills</h2>
+<ul>
+<li>Python, Data Analysis, Visualization</li>
+<li>Econometrics, Statistics, Accounting</li>
+<li>Academic Writing, Logical Analysis</li>
+</ul>
+<h2>Education</h2>
+<p>East China University of Political Science and Law</p >
+<p>Last Updated: 2026-03-27</p >
+</div>
+
+<script>
+function show(lang){
+document.querySelector('.zh').classList.remove('show');
+document.querySelector('.en').classList.remove('show');
+document.querySelector('.'+lang).classList.add('show');
+}
+</script>
+</body>
+</html>
